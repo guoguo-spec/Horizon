@@ -3,6 +3,7 @@
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "api_key_env": "GOOGLE_API_KEY",
+    "languages": ["zh", "en"],
     "throttle_sec": 6
   },
   "sources": {
@@ -11,10 +12,46 @@
         "name": "Simon Willison",
         "url": "https://simonwillison.net/atom/everything/",
         "profile": "tech-news"
+      },
+      {
+        "name": "Stratechery",
+        "url": "https://stratechery.com/feed/",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Techmeme",
+        "url": "https://techmeme.com/feed.xml",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Ars Technica",
+        "url": "https://feeds.arstechnica.com/arstechnica/index",
+        "profile": "tech-news"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/feed/",
+        "profile": "tech-news"
+      },
+      {
+        "name": "FT Markets",
+        "url": "https://www.ft.com/markets?format=rss"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://feeds.marketwatch.com/marketwatch/topstories"
+      },
+      {
+        "name": "Seeking Alpha Breaking",
+        "url": "https://seekingalpha.com/market_currents.xml"
+      },
+      {
+        "name": "Investing.com Economy",
+        "url": "https://www.investing.com/rss/news_14.rss"
       }
     ]
   },
   "digest": {
-    "max_items": 5
+    "max_items": 8
   }
 }
